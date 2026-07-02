@@ -2,7 +2,9 @@
 
 A multi-stage automation pipeline I built in 2022 for the development office at Ben-Gurion University. It processes the monthly donation-remittance spreadsheets sent by the Canadian and American associate organizations (CABGU and AABGU) and drives them into the university's Salesforce-based donor CRM (internally called SuperTUT).
 
-Before this, the office did the whole process by hand every month. It was slow and error-prone, and a single mistake in a live financial system could create duplicate donors, credit a gift to the wrong person, or misallocate money to the wrong budget. This pipeline automated it and replaced a full-time manual role.
+I did this in three stages. First, I re-engineered the office's manual donation-processing workflow into a systematic, repeatable procedure, replacing an ad-hoc process with a streamlined one built around sophisticated Excel lookups I designed (nested soft-credit relinking, multi-report Salesforce ID resolution, and format-string fixes for zip codes and dates). Second, I wrote that procedure up as a formal runbook so it could be run reliably by someone other than me. Third, I automated the whole procedure end-to-end in the Python pipeline in this repository.
+
+The manual process this replaced was slow and error-prone, and a single mistake in a live financial system could create duplicate donors, credit a gift to the wrong person, or misallocate money to the wrong budget. The pipeline removed that risk and replaced a full-time manual role.
 
 ## Note on authorship and dates
 
